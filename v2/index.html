@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>LinkLab by WE Media</title>
-<link rel="icon" href="assets/li.webp">
+<link rel="icon" href="data:,">
 <style>
 @font-face{font-family:"Golos Text";src:url(assets/Golos-cyrillic-ext.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
 @font-face{font-family:"Golos Text";src:url(assets/Golos-cyrillic.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
@@ -149,6 +149,15 @@ a{color:#F0F0F0}a:hover{color:#F0F0F0}
 .ll .steps li:not(:last-child)::before{background:#6B6868}
 .ll .q{border-top-color:#6B6868}
 .ll .who:nth-child(1) .avatar i{background:#155DFC}.ll .who:nth-child(2) .avatar i{background:#FF6900}.ll .who:nth-child(3) .avatar i{background:#A800B7}
+.ll .who{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.ll .who>h3{font-size:clamp(22px,2.3vw,33px)!important;max-width:15em}
+.ll .why{display:block}.ll .args{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 80px}
+.ll .args>div{padding-top:22px;border-top:2px solid currentColor}
+.ll .mail{font-size:clamp(20px,2vw,28px);font-weight:600}
+.ll .full .flink{display:inline;padding:0;min-height:0}
+.ll .net,.ll .dots{display:block;width:100%;height:auto;overflow:visible}
+@media (max-width:960px){.ll .who{grid-template-columns:minmax(0,1fr);gap:10px}.ll .who>:first-child{grid-row:auto}.ll .who>:last-child{grid-column:auto}}
+@media (max-width:640px){.ll .args{grid-template-columns:minmax(0,1fr)}}
 
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}</style>
@@ -169,17 +178,12 @@ html{scroll-behavior:smooth}</style>
 </div>
 <div class="brand">
 <div class="lock" translate="no">
-<img class="li" src="assets/li.webp" width="400" height="400" alt="Знак Li" style="display: block; flex: none">
 <div class="hd mark" style="line-height: 0.76; letter-spacing: -0.022em">LinkLab</div>
 </div>
 <div class="by" translate="no" style="line-height: 1; font-weight: 600; letter-spacing: -0.01em">by WE Media</div>
 </div>
 <div class="face" style="position: absolute">
-<div class="ring"></div>
-<div class="avatar">
-<i class="g"></i>
-<img class="p" src="assets/hero-w.webp" width="704" height="1184" fetchpriority="high" alt="Женщина в тёмно-синем костюме со скрещёнными руками, деловой портрет" style="width: 92%; left: 4%; top: 0">
-</div>
+<svg class="net" viewBox="0 0 400 472" aria-hidden="true"><g stroke="#5A5757" stroke-width="3" fill="none"><path d="M200 262L92 96"/><path d="M200 262L262 64"/><path d="M200 262L358 178"/><path d="M200 262L340 352"/><path d="M200 262L176 428"/><path d="M200 262L42 300"/><path opacity=".5" d="M92 96L262 64L358 178L340 352L176 428L42 300Z"/></g><circle cx="200" cy="262" r="92" fill="#53FE97"/><g fill="#171515"><circle cx="200" cy="234" r="27"/><path d="M148 316c0-30 22-46 52-46s52 16 52 46z"/></g><circle cx="92" cy="96" r="40" fill="#155DFC"/><path transform="translate(70.0 74.0) scale(1.833)" d="M5 21V4h9v17M14 10h5v11M3 21h18M8 8h3M8 12h3M8 16h3" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="262" cy="64" r="34" fill="#A800B7"/><path transform="translate(243.3 45.3) scale(1.558)" d="M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="358" cy="178" r="38" fill="#FF6900"/><path transform="translate(337.1 157.1) scale(1.742)" d="M4 17l5.5-5.5 4 4L20 8M14.500 8H20v5.500" fill="none" stroke="#171515" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="340" cy="352" r="42" fill="#C6005C"/><path transform="translate(316.9 328.9) scale(1.925)" d="M4 8h16v11H4zM9 8V5h6v3M4 13h16" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="176" cy="428" r="36" fill="#2AABED"/><path transform="translate(156.2 408.2) scale(1.650)" d="M4 5h16v11H11l-5 4v-4H4z" fill="none" stroke="#171515" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="42" cy="300" r="38" fill="#7F22FE"/><path transform="translate(21.1 279.1) scale(1.742)" d="M12 3.500l2.600 5.400 5.900.800-4.300 4.100 1.100 5.900L12 16.900l-5.300 2.800 1.100-5.900L3.500 9.700l5.900-.800z" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>
 </div>
 </div>
 </div>
@@ -201,17 +205,14 @@ html{scroll-behavior:smooth}</style>
 <h2 style="font-size: clamp(29px, 3.6vw, 52px); line-height: 1.04; letter-spacing: -0.016em; max-width: 17em">Кому LinkLab помогает выйти на&nbsp;нужных людей через LinkedIn</h2>
 <div style="display: flex; flex-direction: column; margin-top: clamp(24px, 2.6vw, 38px)">
 <article class="who" style="padding: 18px 0; border-top: 1px solid rgba(240, 240, 240, 0.2)">
-<div class="avatar"><i></i><img src="assets/founder-c.webp" width="560" height="560" loading="lazy" alt="Портрет мужчины с короткой бородой" style="width: 118%; left: -9%; bottom: 0"></div>
 <h3 style="font-size: clamp(20px, 1.85vw, 26px); line-height: 1.14; letter-spacing: -0.01em">CEO и&nbsp;фаундеры с&nbsp;экспортом или фандрайзингом</h3>
 <p>Вы продаёте в&nbsp;США, Европу или MENA или поднимаете раунд. Инвестор и&nbsp;зарубежный партнёр смотрят ваш LinkedIn до&nbsp;встречи&nbsp;— мы делаем профиль, который подтверждает вашу экспертизу и&nbsp;открывает двери к&nbsp;переговорам.</p>
 </article>
 <article class="who" style="padding: 18px 0; border-top: 1px solid rgba(240, 240, 240, 0.2)">
-<div class="avatar"><i></i><img src="assets/top-c.webp" width="560" height="560" loading="lazy" alt="Портрет седого руководителя в костюме и галстуке" style="width: 118%; left: -9%; bottom: 0"></div>
 <h3 style="font-size: clamp(20px, 1.85vw, 26px); line-height: 1.14; letter-spacing: -0.01em">Топ-менеджеры и&nbsp;корпорации Центральной Азии</h3>
 <p>Личный бренд первого лица укрепляет доверие к&nbsp;компании у&nbsp;партнёров, клиентов и&nbsp;профессионального сообщества. Мы выстраиваем LinkedIn руководителя и&nbsp;страницу компании как единый деловой канал.</p>
 </article>
 <article class="who" style="padding: 18px 0; border-top: 1px solid rgba(240, 240, 240, 0.2); border-bottom: 1px solid rgba(240, 240, 240, 0.2)">
-<div class="avatar"><i></i><img src="assets/it-c.webp" width="560" height="560" loading="lazy" alt="Портрет молодой женщины в круглых очках" style="width: 118%; left: -9%; bottom: 0"></div>
 <h3 style="font-size: clamp(20px, 1.85vw, 26px); line-height: 1.14; letter-spacing: -0.01em">IT-эксперты и&nbsp;кандидаты на&nbsp;международную карьеру&nbsp;/ визу талантов США</h3>
 <div>
 <p>Сильный профессиональный профиль и&nbsp;публикации в&nbsp;медиа показывают ваш путь и&nbsp;достижения в&nbsp;одном месте&nbsp;— для международных работодателей, партнёров и&nbsp;профессионального сообщества.</p>
@@ -226,8 +227,7 @@ html{scroll-behavior:smooth}</style>
 <div class="wrap" style="padding-top: clamp(44px, 4.3vw, 62px); padding-bottom: clamp(44px, 4.3vw, 62px)">
 <h2 style="font-size: clamp(32px, 4.5vw, 64px); line-height: 1; letter-spacing: -0.018em">Почему LinkLab by&nbsp;WE&nbsp;Media</h2>
 <div class="why" style="margin-top: clamp(26px, 2.8vw, 40px)">
-<div class="shot"><img src="assets/lead-c.webp" width="760" height="1069" loading="lazy" alt="Руководитель в тёмно-синем костюме со скрещёнными руками"></div>
-<div style="display: flex; flex-direction: column; justify-content: space-between; gap: 48px">
+<div class="args">
 <div>
 <h3 style="font-size: clamp(23px, 2.3vw, 33px); line-height: 1.08; letter-spacing: -0.013em">LinkedIn&nbsp;— первая точка проверки</h3>
 <p style="margin-top: 18px; font-size: clamp(18px, 1.4vw, 20px); color: #D5D8DF">Инвесторы, зарубежные клиенты и&nbsp;партнёры заходят в&nbsp;LinkedIn до&nbsp;встречи с&nbsp;вами. Профиль руководителя&nbsp;— визитная карточка, по&nbsp;которой решают, стоит&nbsp;ли продолжать разговор.</p>
@@ -245,7 +245,7 @@ html{scroll-behavior:smooth}</style>
 <div class="wrap" style="padding-top: clamp(44px, 4.3vw, 62px); padding-bottom: clamp(44px, 4.3vw, 62px)">
 <div class="facts">
 <div style="display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; gap: 40px">
-<h3 style="font-size: clamp(23px, 2.3vw, 33px); line-height: 1.08; letter-spacing: -0.013em">Усиление через&nbsp;медиагруппу WE&nbsp;Media&nbsp;Group&nbsp;/ The&nbsp;Tech</h3>
+<h3 style="font-size: clamp(23px, 2.3vw, 33px); line-height: 1.08; letter-spacing: -0.013em">Усиление через&nbsp;WE&nbsp;Media&nbsp;Group</h3>
 <div class="logos"><img src="assets/we.png" width="900" height="271" loading="lazy" alt="WE media group"><img src="assets/thetech.svg" width="6080" height="1401" loading="lazy" alt="The Tech"></div>
 </div>
 <ul style="list-style: none; margin: 0; padding: 0; font-size: clamp(19px, 1.75vw, 25px); line-height: 1.35; font-weight: 500; letter-spacing: -0.01em">
@@ -379,7 +379,7 @@ html{scroll-behavior:smooth}</style>
 </div>
 </fieldset>
 <button class="btn b-mint b-form full" type="submit" style="width: 100%"><span>Получить <span class="nb">мини-аудит</span></span></button>
-<p class="full" style="font-size: 14px; line-height: 1.45">Нажимая кнопку, вы соглашаетесь на&nbsp;обработку персональных данных. <span style="background: #3A3838">[ссылка на&nbsp;политику конфиденциальности&nbsp;— вставить]</span></p>
+<p class="full" style="font-size: 14px; line-height: 1.45">Нажимая кнопку, вы соглашаетесь на&nbsp;обработку персональных данных. <a class="flink" href="https://the-tech.media/privacy#toc-0" target="_blank" rel="noopener">Политика конфиденциальности</a></p>
 </form>
 </div>
 <div id="sent" hidden>
@@ -421,16 +421,13 @@ html{scroll-behavior:smooth}</style>
 <div class="foot">
 <div translate="no">
 <div class="lock" translate="no">
-<img loading="lazy" class="li" src="assets/li.webp" width="400" height="400" alt="" style="display: block; flex: none">
 <div class="hd mark" style="line-height: 0.76; letter-spacing: -0.022em">LinkLab</div>
 </div>
 <div style="margin-top: 14px; font-size: 20px; line-height: 1; font-weight: 600; letter-spacing: -0.01em">by WE Media</div>
 </div>
 <div class="finfo">
 <div style="display: flex; flex-direction: column; gap: 10px; font-size: 17px; line-height: 1.4">
-<p>Сайт WE&nbsp;Media Group: <a class="flink" href="https://wemedia.group">wemedia.group</a></p>
-<p style="display: flex; align-items: center; gap: 12px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="#25D366" style="flex: none"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg><span>WhatsApp отдела продаж: [вставить номер]</span></p>
-<p style="display: flex; align-items: center; gap: 12px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="#2AABED" style="flex: none"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"></path></svg><span>Telegram отдела продаж: [вставить ник]</span></p>
+<p><a class="flink mail" href="mailto:sales@wecom.agency">sales@wecom.agency</a></p>
 </div>
 </div>
 </div>
